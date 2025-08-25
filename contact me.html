@@ -1,0 +1,69 @@
+<html>
+    <head>
+        <title>Contact Me</title>
+    </head>
+    <style>
+        form{
+            border: 1px solid black;
+            border-radius: 20px;
+            padding: 16px;
+            width: 400px;
+        }
+        input,select{
+            width: 100%;
+            padding: 4px;
+        }
+        textarea {
+            width: 100%;
+            height: 300px;
+            font-size: 20px;
+            padding: 4px;
+        }
+        .sendbtn,.clearbtn{
+            text-align: center;
+            width: 60px;
+        }
+    </style>
+    <body>
+         <p>
+            <a href="./index.html">Home |</a> 
+            <a href="./education.html">Education |</a> 
+            <a href="./work experience.html">Work experience |</a> 
+            <a href="./contact me.html">Contact Me </a> 
+        </p>
+        <hr>
+        <h1>Contact Me</h1>
+        
+        <form action="">
+        <p>Enter your info.</p>
+
+        <div>
+            <label for="yourname">Your name</label><br>
+            <input type="text">
+        </div>
+        <div>
+            <label for="youremail">Your E-mail</label><br>
+            <input type="text">
+        </div>
+        <div>
+            <label for="gender">Gender</label><br>
+            <select>
+                <option disabled selected>pls select</option>
+                <option>Female</option>
+                <option>Male</option>
+                <option>Lqbtq</option>
+            </select>
+        </div>
+        <div>
+            <label for="Msg">Message</label><br>
+            <textarea id="Msg" row="5" cols="25"> </textarea>
+        </div>
+        <br>
+        <div>
+            <input class="Sendbtn" type="Send" value="Send">
+            <input class="Clearbtn" type="Clear" value="Clear">
+        </div>
+    </form>
+
+    </body>
+</html>
